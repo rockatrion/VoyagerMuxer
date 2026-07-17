@@ -1,0 +1,39 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "VoyagerMuxer.UI/1.0.0": {
+        "dependencies": {
+          "VoyagerMuxer.Core": "1.0.0"
+        },
+        "runtime": {
+          "VoyagerMuxer.UI.dll": {}
+        }
+      },
+      "VoyagerMuxer.Core/1.0.0": {
+        "runtime": {
+          "VoyagerMuxer.Core.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "VoyagerMuxer.UI/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "VoyagerMuxer.Core/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

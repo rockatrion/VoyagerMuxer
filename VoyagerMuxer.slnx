@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="VoyagerMuxer.Core/VoyagerMuxer.Core.csproj" />
+  <Project Path="VoyagerMuxer.UI/VoyagerMuxer.UI.csproj" />
+</Solution>

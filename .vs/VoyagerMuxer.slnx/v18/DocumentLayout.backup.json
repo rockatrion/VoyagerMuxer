@@ -1,0 +1,238 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "F:\\Proyecto\\VoyagerMuxer\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{27B5DD2C-9D15-4EFE-91F8-481C8841C2D1}|VoyagerMuxer.Core\\VoyagerMuxer.Core.csproj|f:\\proyecto\\voyagermuxer\\voyagermuxer.core\\services\\ffprobeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{27B5DD2C-9D15-4EFE-91F8-481C8841C2D1}|VoyagerMuxer.Core\\VoyagerMuxer.Core.csproj|solutionrelative:voyagermuxer.core\\services\\ffprobeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{27B5DD2C-9D15-4EFE-91F8-481C8841C2D1}|VoyagerMuxer.Core\\VoyagerMuxer.Core.csproj|f:\\proyecto\\voyagermuxer\\voyagermuxer.core\\helpers\\processrunner.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{27B5DD2C-9D15-4EFE-91F8-481C8841C2D1}|VoyagerMuxer.Core\\VoyagerMuxer.Core.csproj|solutionrelative:voyagermuxer.core\\helpers\\processrunner.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{27B5DD2C-9D15-4EFE-91F8-481C8841C2D1}|VoyagerMuxer.Core\\VoyagerMuxer.Core.csproj|f:\\proyecto\\voyagermuxer\\voyagermuxer.core\\models\\mediainfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{27B5DD2C-9D15-4EFE-91F8-481C8841C2D1}|VoyagerMuxer.Core\\VoyagerMuxer.Core.csproj|solutionrelative:voyagermuxer.core\\models\\mediainfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{27B5DD2C-9D15-4EFE-91F8-481C8841C2D1}|VoyagerMuxer.Core\\VoyagerMuxer.Core.csproj|f:\\proyecto\\voyagermuxer\\voyagermuxer.core\\models\\mediastream.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{27B5DD2C-9D15-4EFE-91F8-481C8841C2D1}|VoyagerMuxer.Core\\VoyagerMuxer.Core.csproj|solutionrelative:voyagermuxer.core\\models\\mediastream.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{27B5DD2C-9D15-4EFE-91F8-481C8841C2D1}|VoyagerMuxer.Core\\VoyagerMuxer.Core.csproj|f:\\proyecto\\voyagermuxer\\voyagermuxer.core\\services\\audioconverterservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{27B5DD2C-9D15-4EFE-91F8-481C8841C2D1}|VoyagerMuxer.Core\\VoyagerMuxer.Core.csproj|solutionrelative:voyagermuxer.core\\services\\audioconverterservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B3FB8641-D7E2-D68E-2EA5-92B4F20C36BC}|VoyagerMuxer.UI\\VoyagerMuxer.UI.csproj|f:\\proyecto\\voyagermuxer\\voyagermuxer.ui\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B3FB8641-D7E2-D68E-2EA5-92B4F20C36BC}|VoyagerMuxer.UI\\VoyagerMuxer.UI.csproj|solutionrelative:voyagermuxer.ui\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B3FB8641-D7E2-D68E-2EA5-92B4F20C36BC}|VoyagerMuxer.UI\\VoyagerMuxer.UI.csproj|f:\\proyecto\\voyagermuxer\\voyagermuxer.ui\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{B3FB8641-D7E2-D68E-2EA5-92B4F20C36BC}|VoyagerMuxer.UI\\VoyagerMuxer.UI.csproj|solutionrelative:voyagermuxer.ui\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B3FB8641-D7E2-D68E-2EA5-92B4F20C36BC}|VoyagerMuxer.UI\\VoyagerMuxer.UI.csproj|f:\\proyecto\\voyagermuxer\\voyagermuxer.ui\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B3FB8641-D7E2-D68E-2EA5-92B4F20C36BC}|VoyagerMuxer.UI\\VoyagerMuxer.UI.csproj|solutionrelative:voyagermuxer.ui\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B3FB8641-D7E2-D68E-2EA5-92B4F20C36BC}|VoyagerMuxer.UI\\VoyagerMuxer.UI.csproj|f:\\proyecto\\voyagermuxer\\voyagermuxer.ui\\form1.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}",
+      "RelativeMoniker": "D:0:0:{B3FB8641-D7E2-D68E-2EA5-92B4F20C36BC}|VoyagerMuxer.UI\\VoyagerMuxer.UI.csproj|solutionrelative:voyagermuxer.ui\\form1.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B3FB8641-D7E2-D68E-2EA5-92B4F20C36BC}|VoyagerMuxer.UI\\VoyagerMuxer.UI.csproj|f:\\proyecto\\voyagermuxer\\voyagermuxer.ui\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B3FB8641-D7E2-D68E-2EA5-92B4F20C36BC}|VoyagerMuxer.UI\\VoyagerMuxer.UI.csproj|solutionrelative:voyagermuxer.ui\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B3FB8641-D7E2-D68E-2EA5-92B4F20C36BC}|VoyagerMuxer.UI\\VoyagerMuxer.UI.csproj|f:\\proyecto\\voyagermuxer\\voyagermuxer.ui\\voyagermuxer.ui.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{B3FB8641-D7E2-D68E-2EA5-92B4F20C36BC}|VoyagerMuxer.UI\\VoyagerMuxer.UI.csproj|solutionrelative:voyagermuxer.ui\\voyagermuxer.ui.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B3FB8641-D7E2-D68E-2EA5-92B4F20C36BC}|VoyagerMuxer.UI\\VoyagerMuxer.UI.csproj|f:\\proyecto\\voyagermuxer\\voyagermuxer.ui\\program.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}",
+      "RelativeMoniker": "D:0:0:{B3FB8641-D7E2-D68E-2EA5-92B4F20C36BC}|VoyagerMuxer.UI\\VoyagerMuxer.UI.csproj|solutionrelative:voyagermuxer.ui\\program.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{27B5DD2C-9D15-4EFE-91F8-481C8841C2D1}|VoyagerMuxer.Core\\VoyagerMuxer.Core.csproj|f:\\proyecto\\voyagermuxer\\voyagermuxer.core\\voyagermuxer.core.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{27B5DD2C-9D15-4EFE-91F8-481C8841C2D1}|VoyagerMuxer.Core\\VoyagerMuxer.Core.csproj|solutionrelative:voyagermuxer.core\\voyagermuxer.core.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MediaInfo.cs",
+              "DocumentMoniker": "F:\\Proyecto\\VoyagerMuxer\\VoyagerMuxer.Core\\Models\\MediaInfo.cs",
+              "RelativeDocumentMoniker": "VoyagerMuxer.Core\\Models\\MediaInfo.cs",
+              "ToolTip": "F:\\Proyecto\\VoyagerMuxer\\VoyagerMuxer.Core\\Models\\MediaInfo.cs",
+              "RelativeToolTip": "VoyagerMuxer.Core\\Models\\MediaInfo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-17T09:52:46.432Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ProcessRunner.cs",
+              "DocumentMoniker": "F:\\Proyecto\\VoyagerMuxer\\VoyagerMuxer.Core\\Helpers\\ProcessRunner.cs",
+              "RelativeDocumentMoniker": "VoyagerMuxer.Core\\Helpers\\ProcessRunner.cs",
+              "ToolTip": "F:\\Proyecto\\VoyagerMuxer\\VoyagerMuxer.Core\\Helpers\\ProcessRunner.cs",
+              "RelativeToolTip": "VoyagerMuxer.Core\\Helpers\\ProcessRunner.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAcwBwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-17T09:53:15.949Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "FFprobeService.cs",
+              "DocumentMoniker": "F:\\Proyecto\\VoyagerMuxer\\VoyagerMuxer.Core\\Services\\FFprobeService.cs",
+              "RelativeDocumentMoniker": "VoyagerMuxer.Core\\Services\\FFprobeService.cs",
+              "ToolTip": "F:\\Proyecto\\VoyagerMuxer\\VoyagerMuxer.Core\\Services\\FFprobeService.cs",
+              "RelativeToolTip": "VoyagerMuxer.Core\\Services\\FFprobeService.cs",
+              "ViewState": "AgIAADIAAAAAAAAAAAAgwDoAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-17T12:02:25.972Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MediaStream.cs",
+              "DocumentMoniker": "F:\\Proyecto\\VoyagerMuxer\\VoyagerMuxer.Core\\Models\\MediaStream.cs",
+              "RelativeDocumentMoniker": "VoyagerMuxer.Core\\Models\\MediaStream.cs",
+              "ToolTip": "F:\\Proyecto\\VoyagerMuxer\\VoyagerMuxer.Core\\Models\\MediaStream.cs",
+              "RelativeToolTip": "VoyagerMuxer.Core\\Models\\MediaStream.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAA5wAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-17T12:01:53.944Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AudioConverterService.cs",
+              "DocumentMoniker": "F:\\Proyecto\\VoyagerMuxer\\VoyagerMuxer.Core\\Services\\AudioConverterService.cs",
+              "RelativeDocumentMoniker": "VoyagerMuxer.Core\\Services\\AudioConverterService.cs",
+              "ToolTip": "F:\\Proyecto\\VoyagerMuxer\\VoyagerMuxer.Core\\Services\\AudioConverterService.cs",
+              "RelativeToolTip": "VoyagerMuxer.Core\\Services\\AudioConverterService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-17T11:45:05.368Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "F:\\Proyecto\\VoyagerMuxer\\VoyagerMuxer.UI\\Form1.cs",
+              "RelativeDocumentMoniker": "VoyagerMuxer.UI\\Form1.cs",
+              "ToolTip": "F:\\Proyecto\\VoyagerMuxer\\VoyagerMuxer.UI\\Form1.cs",
+              "RelativeToolTip": "VoyagerMuxer.UI\\Form1.cs",
+              "ViewState": "AgIAABQBAAAAAAAAAAAwwCYBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-17T10:17:04.64Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Form1.Designer.cs",
+              "DocumentMoniker": "F:\\Proyecto\\VoyagerMuxer\\VoyagerMuxer.UI\\Form1.Designer.cs",
+              "RelativeDocumentMoniker": "VoyagerMuxer.UI\\Form1.Designer.cs",
+              "ToolTip": "F:\\Proyecto\\VoyagerMuxer\\VoyagerMuxer.UI\\Form1.Designer.cs",
+              "RelativeToolTip": "VoyagerMuxer.UI\\Form1.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAIAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-17T10:12:20.324Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Form1.cs [Dise\u00F1o]",
+              "DocumentMoniker": "F:\\Proyecto\\VoyagerMuxer\\VoyagerMuxer.UI\\Form1.cs",
+              "RelativeDocumentMoniker": "VoyagerMuxer.UI\\Form1.cs",
+              "ToolTip": "F:\\Proyecto\\VoyagerMuxer\\VoyagerMuxer.UI\\Form1.cs [Dise\u00F1o]",
+              "RelativeToolTip": "VoyagerMuxer.UI\\Form1.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-17T10:16:23.251Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Form1.resx",
+              "DocumentMoniker": "F:\\Proyecto\\VoyagerMuxer\\VoyagerMuxer.UI\\Form1.resx",
+              "RelativeDocumentMoniker": "VoyagerMuxer.UI\\Form1.resx",
+              "ToolTip": "F:\\Proyecto\\VoyagerMuxer\\VoyagerMuxer.UI\\Form1.resx",
+              "RelativeToolTip": "VoyagerMuxer.UI\\Form1.resx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2026-07-17T10:12:17.224Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "VoyagerMuxer.UI",
+              "DocumentMoniker": "F:\\Proyecto\\VoyagerMuxer\\VoyagerMuxer.UI\\VoyagerMuxer.UI.csproj",
+              "RelativeDocumentMoniker": "VoyagerMuxer.UI\\VoyagerMuxer.UI.csproj",
+              "ToolTip": "F:\\Proyecto\\VoyagerMuxer\\VoyagerMuxer.UI\\VoyagerMuxer.UI.csproj",
+              "RelativeToolTip": "VoyagerMuxer.UI\\VoyagerMuxer.UI.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-07-17T09:55:20.237Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Program.cs",
+              "DocumentMoniker": "F:\\Proyecto\\VoyagerMuxer\\VoyagerMuxer.UI\\Program.cs",
+              "RelativeDocumentMoniker": "VoyagerMuxer.UI\\Program.cs",
+              "ToolTip": "F:\\Proyecto\\VoyagerMuxer\\VoyagerMuxer.UI\\Program.cs",
+              "RelativeToolTip": "VoyagerMuxer.UI\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-17T09:54:10.096Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Program.resx",
+              "DocumentMoniker": "F:\\Proyecto\\VoyagerMuxer\\VoyagerMuxer.UI\\Program.resx",
+              "RelativeDocumentMoniker": "VoyagerMuxer.UI\\Program.resx",
+              "ToolTip": "F:\\Proyecto\\VoyagerMuxer\\VoyagerMuxer.UI\\Program.resx",
+              "RelativeToolTip": "VoyagerMuxer.UI\\Program.resx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2026-07-17T10:04:32.076Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "VoyagerMuxer.Core",
+              "DocumentMoniker": "F:\\Proyecto\\VoyagerMuxer\\VoyagerMuxer.Core\\VoyagerMuxer.Core.csproj",
+              "RelativeDocumentMoniker": "VoyagerMuxer.Core\\VoyagerMuxer.Core.csproj",
+              "ToolTip": "F:\\Proyecto\\VoyagerMuxer\\VoyagerMuxer.Core\\VoyagerMuxer.Core.csproj",
+              "RelativeToolTip": "VoyagerMuxer.Core\\VoyagerMuxer.Core.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-07-17T09:52:26.726Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+F:\Proyecto\VoyagerMuxer\VoyagerMuxer.Core\bin\Debug\net10.0\VoyagerMuxer.Core.deps.json
+F:\Proyecto\VoyagerMuxer\VoyagerMuxer.Core\bin\Debug\net10.0\VoyagerMuxer.Core.dll
+F:\Proyecto\VoyagerMuxer\VoyagerMuxer.Core\bin\Debug\net10.0\VoyagerMuxer.Core.pdb
+F:\Proyecto\VoyagerMuxer\VoyagerMuxer.Core\obj\Debug\net10.0\VoyagerMuxer.Core.GeneratedMSBuildEditorConfig.editorconfig
+F:\Proyecto\VoyagerMuxer\VoyagerMuxer.Core\obj\Debug\net10.0\VoyagerMuxer.Core.AssemblyInfoInputs.cache
+F:\Proyecto\VoyagerMuxer\VoyagerMuxer.Core\obj\Debug\net10.0\VoyagerMuxer.Core.AssemblyInfo.cs
+F:\Proyecto\VoyagerMuxer\VoyagerMuxer.Core\obj\Debug\net10.0\VoyagerMuxer.Core.csproj.CoreCompileInputs.cache
+F:\Proyecto\VoyagerMuxer\VoyagerMuxer.Core\obj\Debug\net10.0\VoyagerMuxer.Core.dll
+F:\Proyecto\VoyagerMuxer\VoyagerMuxer.Core\obj\Debug\net10.0\refint\VoyagerMuxer.Core.dll
+F:\Proyecto\VoyagerMuxer\VoyagerMuxer.Core\obj\Debug\net10.0\VoyagerMuxer.Core.pdb
+F:\Proyecto\VoyagerMuxer\VoyagerMuxer.Core\obj\Debug\net10.0\ref\VoyagerMuxer.Core.dll
